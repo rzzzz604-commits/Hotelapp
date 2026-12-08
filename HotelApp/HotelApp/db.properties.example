@@ -1,0 +1,6 @@
+# Скопируйте этот файл, назовите копию db.properties и впишите свой пароль от PostgreSQL.
+# Файл db.properties не загружается на GitHub (он указан в .gitignore).
+db.host=localhost
+db.port=5432
+db.user=postgres
+db.password=ВАШ_ПАРОЛЬ
